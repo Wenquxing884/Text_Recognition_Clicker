@@ -233,11 +233,4 @@ copies or substantial portions of the Software.
 
 本项目采用MIT许可证开源 - 详情请查看 [LICENSE](LICENSE) 文件
 
-## 联系方式
-
-如有问题或建议，请联系：
-- 邮箱：[1743243863@qq.com]
-
----
-
 *祝您使用愉快！*
